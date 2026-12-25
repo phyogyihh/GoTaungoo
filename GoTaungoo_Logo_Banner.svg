@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 260" fill="none">
+  <defs>
+    <linearGradient id="gtGrad" x1="20" y1="20" x2="230" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </linearGradient>
+  </defs>
+  <!-- Rounded Emerald Icon -->
+  <rect x="20" y="25" width="210" height="210" rx="56" fill="url(#gtGrad)"/>
+  <!-- White Map Pin -->
+  <path d="M125 60 C91 60 64 87 64 121 C64 162 125 206 125 206 C125 206 186 162 186 121 C186 87 159 60 125 60 Z" fill="#FFFFFF"/>
+  <!-- Inner Emerald Circle + Mini Car Silhouette -->
+  <circle cx="125" cy="118" r="28" fill="#047857"/>
+  <rect x="108" y="114" width="34" height="14" rx="5" fill="#FFFFFF"/>
+  <path d="M113 114 L117 106 H133 L137 114 Z" fill="#FFFFFF"/>
+  <circle cx="115" cy="129" r="4" fill="#A7F3D0"/>
+  <circle cx="135" cy="129" r="4" fill="#A7F3D0"/>
+  <!-- Brand Wordmark -->
+  <text x="268" y="148" font-family="Segoe UI, Arial, sans-serif" font-size="96" font-weight="800" fill="#0F172A">Go<tspan fill="#059669">Taungoo</tspan></text>
+  <text x="272" y="196" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="600" fill="#64748B" letter-spacing="0.5">Trust-First Safe Mobility &amp; Smart Scheduling</text>
+</svg>
